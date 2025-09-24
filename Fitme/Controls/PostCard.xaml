@@ -1,0 +1,23 @@
+﻿<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             x:Class="MySocialApp.Controls.PostCard"
+             StyleClass="card">
+    <VerticalStackLayout>
+        <!-- User Info -->
+        <HorizontalStackLayout Padding="10" Spacing="10">
+            <Image Source="{Binding User.Avatar}" WidthRequest="40" HeightRequest="40" Aspect="AspectFill" Clip="EllipseGeometry 20,20,20,20"/>
+            <Label Text="{Binding User.Username}" FontAttributes="Bold" VerticalOptions="Center"/>
+        </HorizontalStackLayout>
+
+        <!-- Post Image -->
+        <Image Source="{Binding Image}" Aspect="AspectFill" HeightRequest="250"/>
+
+        <!-- Actions -->
+        <HorizontalStackLayout Spacing="20" Padding="10">
+            <Button Text="♥" Class="nav-icon"/>
+            <Button Text="💬" Class="nav-icon"/>
+        </HorizontalStackLayout>
+
+        <!-- Caption -->
+        <Label Text="{Binding Caption}" Padding="10,0"/>
+    </VerticalStackLayout>
+</ContentView>

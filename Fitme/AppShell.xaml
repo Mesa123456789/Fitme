@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MySocialApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <ShellContent Title="Home" ContentTemplate="{DataTemplate local:FeedPage}" Route="/" />
+        <ShellContent Title="Search" ContentTemplate="{DataTemplate local:SearchPage}" Route="search" />
+        <ShellContent Title="Create" ContentTemplate="{DataTemplate local:CreatePostPage}" Route="create" />
+        <ShellContent Title="Notifications" ContentTemplate="{DataTemplate local:NotificationsPage}" Route="notifications" />
+        <ShellContent Title="Profile" ContentTemplate="{DataTemplate local:OwnProfilePage}" Route="profile" />
+    </TabBar>
+</Shell>

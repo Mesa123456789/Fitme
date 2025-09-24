@@ -1,0 +1,33 @@
+.container {
+    padding: 16px;
+    margin: 8px;
+}
+
+.textfield {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.primary-button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-icon {
+    font-size: 20px;
+    color: #333;
+}
